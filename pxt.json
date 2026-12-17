@@ -194,6 +194,7 @@
         "_locales/fr/curriculum/ms-solarpanel-use.md",
         "_locales/fr/curriculum/ms-sumppump-modify.md",
         "_locales/fr/curriculum/ms-sumppump-use.md",
+        "_locales/fr/curriculum/turbidity-meters-combined.md",
         "_locales/fr/curriculum/ms-turbiditymeter-modify.md",
         "_locales/fr/curriculum/ms-turbiditymeter-use.md",
         "_locales/fr/curriculum/ms-windbattery-modify.md",
@@ -209,7 +210,8 @@
         "_locales/fr/curriculum/wind-gr-6-lesson.md",
         "_locales/fr/curriculum/wind-power-storage.md",
         "_locales/fr/curriculum/windenergy.md",
-        "_locales/fr/curriculum/windtrial.md"
+        "_locales/fr/curriculum/windtrial.md",
+        "_locales/es/curriculum/turbidity-meters-combined.md"
     ],
     "testFiles": [
         "tests/test.ts"
