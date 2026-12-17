@@ -162,6 +162,7 @@
         "_locales/fr/curriculum/gr68-turtles-use.md",
         "_locales/fr/curriculum/gr7-wildfire-modify.md",
         "_locales/fr/curriculum/gr7-wildfire-use.md",
+        "_locales/fr/curriculum/smart-farming-combined.md",
         "_locales/fr/curriculum/gr8-smartfarming-modify.md",
         "_locales/fr/curriculum/gr8-smartfarming-use.md",
         "_locales/fr/curriculum/gr9-treeSeeder-modify.md",
@@ -214,6 +215,7 @@
         "_locales/fr/curriculum/windenergy.md",
         "_locales/fr/curriculum/windtrial.md",
         "_locales/es/curriculum/autonomous-electric-vehicles-combined.md",
+        "_locales/es/curriculum/smart-farming-combined.md",
         "_locales/es/curriculum/turbidity-meters-combined.md",
         "_locales/es/curriculum/turtle-safe-beach-light-combined.md"
     ],
