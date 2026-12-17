@@ -345,7 +345,7 @@ Corrigeons ce bogue. On veut chronométrer la pompe seulement quand le sol est *
 
 Ouvre ``||logic:Logique||``. Glisse un bloc ``||logic:si alors||`` dans ``||loops:chaque 10000 ms||``. Déplace tout le code à l'intérieur.
 
-Pour la condition, fais un clic droit sur ``||fwdSensors:moisture1 est en dessous de 20 %||`` et clique sur **Dupliquer**. Mets la copie dans le **si**.
+Pour la condition, fais un clic droit sur ``||fwdSensors:moisture1 est en dessous de 20 %||`` et clique sur **Reproduire**. Mets la copie dans le **si**.
 
 ~hint Dis-m'en plus!
 - Maintenant, le code du chronomètre s'exécute seulement quand le sol est sec.

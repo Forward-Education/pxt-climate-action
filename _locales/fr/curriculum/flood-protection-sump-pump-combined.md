@@ -373,7 +373,7 @@ input.onButtonPressed(Button.A, function () {
 
 Maintenant, fais la même chose pour le bouton **B**, mais pour faire **monter** le seuil.
 
-Fais un clic droit sur ``||input:lorsque le bouton A est pressé||`` et clique sur **Dupliquer**. Change **A** pour **B**. Change **-5** pour **5**.
+Fais un clic droit sur ``||input:lorsque le bouton A est pressé||`` et clique sur **Reproduire**. Change **A** pour **B**. Change **-5** pour **5**.
 
 ```blocks
 let threshold = 0

@@ -168,6 +168,7 @@
         "_locales/fr/curriculum/gr8-smartfarming-use.md",
         "_locales/fr/curriculum/gr9-treeSeeder-modify.md",
         "_locales/fr/curriculum/gr9-treeSeeder-use.md",
+        "_locales/fr/curriculum/vertical-farm-grow-lights-combined.md",
         "_locales/fr/curriculum/gr9-verticalfarm-modify.md",
         "_locales/fr/curriculum/gr9-verticalfarm-use.md",
         "_locales/fr/curriculum/hs-autodelivery-modify.md",
@@ -227,7 +228,8 @@
         "_locales/es/curriculum/hope-spot-station-combined.md",
         "_locales/es/curriculum/smart-farming-combined.md",
         "_locales/es/curriculum/turbidity-meters-combined.md",
-        "_locales/es/curriculum/turtle-safe-beach-light-combined.md"
+        "_locales/es/curriculum/turtle-safe-beach-light-combined.md",
+        "_locales/es/curriculum/vertical-farm-grow-lights-combined.md"
     ],
     "testFiles": [
         "tests/test.ts"
