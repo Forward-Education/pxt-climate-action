@@ -226,7 +226,7 @@ input.onButtonPressed(Button.B, function () {
 
 ## Usar: paso 7
 
-¿Por qué importa el **orden** de estos bloques? ¿Qué pasaría si ``||variables:establecer pumpStop||`` estuviera **antes** del bucle ``||loops:mientras||``?
+¿Por qué importa el **orden** de estos bloques? ¿Qué pasaría si ``||variables:fijar pumpStop||`` estuviera **antes** del bucle ``||loops:mientras||``?
 
 ~hint ¡Cuéntame más!
 - pumpStop se guardaría antes de que la bomba empezara.
@@ -405,7 +405,7 @@ loops.everyInterval(10000, function () {
 
 Al empezar a regar, borra el anillo de luces y enciende un LED rojo.
 
-Abre ``||fwdLights:Luces||``. Dentro del **si**, encima de ``||variables:establecer pumpStart||``, agrega:
+Abre ``||fwdLights:Luces||``. Dentro del **si**, encima de ``||variables:fijar pumpStart||``, agrega:
 
 - ``||fwdLights:establecer todos los píxeles de ledRing1 a||`` **negro**
 - ``||fwdLights:establecer píxel de ledRing1||`` **1** a **rojo**
@@ -465,7 +465,7 @@ loops.everyInterval(10000, function () {
 
 Por último, pon el anillo en **verde** cuando termine el riego.
 
-Arrastra ``||fwdLights:establecer todos los píxeles de ledRing1 a||`` debajo de ``||variables:establecer pumpStop||``, dentro del **si**. Ponlo en **verde**.
+Arrastra ``||fwdLights:establecer todos los píxeles de ledRing1 a||`` debajo de ``||variables:fijar pumpStop||``, dentro del **si**. Ponlo en **verde**.
 
 Descarga y prueba: saca el sensor del agua y ¡observa!
 
