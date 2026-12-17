@@ -182,6 +182,7 @@
         "_locales/fr/curriculum/motm-obs.md",
         "_locales/fr/curriculum/ms-aquaticgarbage-modify.md",
         "_locales/fr/curriculum/ms-aquaticgarbage-use.md",
+        "_locales/fr/curriculum/habitat-monitoring-combined.md",
         "_locales/fr/curriculum/ms-habitatmonitoring-modify.md",
         "_locales/fr/curriculum/ms-habitatmonitoring-use.md",
         "_locales/fr/curriculum/ms-heatislands-modify.md",
@@ -219,6 +220,7 @@
         "_locales/es/curriculum/autonomous-electric-vehicles-combined.md",
         "_locales/es/curriculum/flood-protection-sump-pump-combined.md",
         "_locales/es/curriculum/glacier-tracking-with-satellites-combined.md",
+        "_locales/es/curriculum/habitat-monitoring-combined.md",
         "_locales/es/curriculum/smart-farming-combined.md",
         "_locales/es/curriculum/turbidity-meters-combined.md",
         "_locales/es/curriculum/turtle-safe-beach-light-combined.md"
