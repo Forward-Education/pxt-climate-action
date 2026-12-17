@@ -157,6 +157,7 @@
         "_locales/fr/curriculum/gr5-wind-lvl1.md",
         "_locales/fr/curriculum/gr6-glaciers-modify.md",
         "_locales/fr/curriculum/gr6-glaciers-use.md",
+        "_locales/fr/curriculum/turtle-safe-beach-light-combined.md",
         "_locales/fr/curriculum/gr68-turtles-modify.md",
         "_locales/fr/curriculum/gr68-turtles-use.md",
         "_locales/fr/curriculum/gr7-wildfire-modify.md",
@@ -213,7 +214,8 @@
         "_locales/fr/curriculum/windenergy.md",
         "_locales/fr/curriculum/windtrial.md",
         "_locales/es/curriculum/autonomous-electric-vehicles-combined.md",
-        "_locales/es/curriculum/turbidity-meters-combined.md"
+        "_locales/es/curriculum/turbidity-meters-combined.md",
+        "_locales/es/curriculum/turtle-safe-beach-light-combined.md"
     ],
     "testFiles": [
         "tests/test.ts"
